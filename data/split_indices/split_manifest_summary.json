@@ -1,0 +1,56 @@
+[
+  {
+    "dataset": "davis",
+    "split": "warm",
+    "n_rows": 30056,
+    "train_count": 24044,
+    "test_count": 6012,
+    "heldout_id_type": null,
+    "heldout_id_count": 0
+  },
+  {
+    "dataset": "davis",
+    "split": "drug_cold",
+    "n_rows": 30056,
+    "train_count": 24310,
+    "test_count": 5746,
+    "heldout_id_type": "drug_id",
+    "heldout_id_count": 13
+  },
+  {
+    "dataset": "davis",
+    "split": "target_cold",
+    "n_rows": 30056,
+    "train_count": 24072,
+    "test_count": 5984,
+    "heldout_id_type": "protein_id",
+    "heldout_id_count": 88
+  },
+  {
+    "dataset": "kiba",
+    "split": "warm",
+    "n_rows": 118254,
+    "train_count": 94603,
+    "test_count": 23651,
+    "heldout_id_type": null,
+    "heldout_id_count": 0
+  },
+  {
+    "dataset": "kiba",
+    "split": "drug_cold",
+    "n_rows": 118254,
+    "train_count": 95809,
+    "test_count": 22445,
+    "heldout_id_type": "drug_id",
+    "heldout_id_count": 422
+  },
+  {
+    "dataset": "kiba",
+    "split": "target_cold",
+    "n_rows": 118254,
+    "train_count": 97850,
+    "test_count": 20404,
+    "heldout_id_type": "protein_id",
+    "heldout_id_count": 45
+  }
+]

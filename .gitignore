@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local model caches
+.venv/
+venv/
+env/
+models/
+.cache/
+
+# IDE and notebook state
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/dta/
+data_preprocessing/davis/
+data_preprocessing/kiba/
+data_preprocessing/chembl/
+data/baseline_features/
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# Experiment outputs
+result/
+results/
+outputs/
+logs/
+runs/
+checkpoints/
+*.log
+
+# Large archives and operating-system files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
