@@ -1,0 +1,38 @@
+{
+  "datasets": {
+    "davis": {
+      "feature_csv": "data/davis/dta_features.csv",
+      "point_cloud_dir": "data/davis/point_cloud",
+      "structure_manifest": "data/davis/structure_manifest.csv",
+      "label_column": "affinity",
+      "drug_id_column": "drug_id",
+      "protein_id_column": "protein_id"
+    },
+    "kiba": {
+      "feature_csv": "data/kiba/dta_features.csv",
+      "point_cloud_dir": "data/kiba/point_cloud",
+      "structure_manifest": "data/kiba/structure_manifest.csv",
+      "label_column": "affinity",
+      "drug_id_column": "drug_id",
+      "protein_id_column": "protein_id"
+    },
+    "egfr": {
+      "feature_csv": "data/egfr/egfr_candidates.csv",
+      "point_cloud_dir": "data/egfr/point_cloud",
+      "structure_manifest": "data/egfr/structure_manifest.csv",
+      "label_column": "pIC50",
+      "drug_id_column": "drug_id",
+      "protein_id_column": "protein_id"
+    }
+  },
+  "output_root": "results_e0_e3",
+  "seed": 42,
+  "outer_splits": 5,
+  "inner_validation_fraction": 0.2,
+  "repeated_seeds": [42, 43, 44],
+  "test_fraction": 0.2,
+  "drug_max_points": 64,
+  "protein_max_points": 960,
+  "samplers": ["random", "fps"],
+  "coordinate_variants": ["semantic_only", "attributes_only", "random_coordinates", "shuffled_coordinates", "true_coordinates", "geometry_descriptors_only", "full_model"]
+}

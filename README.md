@@ -1,4 +1,51 @@
-# StrucDTA: 3D point-cloud drug-target affinity modeling
+# StrucDTA: Evaluating Standalone 3D Point-Cloud Representations with $E(3)$-Invariant Dual Encoders for Drug–Target Affinity Prediction
+
+This repository hosts both the **redesigned StrucDTA V2 / Gated (`StrucDTAVariable` & `StrucDTAGated`)** codebase, Stage I–II E0–E8 audit/evaluation scripts, and per-protein 3D structure quality CSV manifests (`Supplementary_Data/`), alongside the preserved **Legacy V1** reference implementation and matched baselines.
+
+## What's New in StrucDTA V2 / Gated
+
+- **Separate $E(3)$-Invariant Dual Encoders (`models/strucdta_variable.py`, `models/strucdta_variable_gated.py`):** Dedicated drug atom ($F_d=10$) and protein $\mathrm{C}_\alpha$ ($F_p=21$) point-cloud encoders with masked centroid centering, intra-entity masked $k$-NN, distance-only 16-center Gaussian RBF edge features (no raw XYZ or non-invariant displacement vectors), and pre-pooling masked structural token compatibility attention. `StrucDTAGated` adds entity-specific distance scales ($8\,\text{\AA}$ drug / $15\,\text{\AA}$ protein), 4D local $E(3)$ invariants, and zero-initialized residual edge gates $\tanh(\gamma_m^{(l)})$ (verified to $\max|\Delta\hat{y}| = 1.91\times 10^{-6}$ under $SO(3)$ rotations and $\pm 100\,\text{\AA}$ translations).
+- **Variable-Length Point Clouds with FPS & Padding Masks (`data/variable_pointcloud_dataset.py`):** Eliminates legacy repeated-point padding (38.57M duplicated protein rows across Davis and KIBA) using true variable-length arrays, zero-padding with boolean masks propagated everywhere, and deterministic farthest point sampling (FPS).
+- **E0–E8 Audit, Outer-Split, and External Benchmark Utilities (`protocol/`):**
+  - `run_e0_audit.py`, `audit_structure_matchers.py`, `audit_point_clouds.py`, `build_strict_structure_map.py`
+  - `build_variable_point_clouds.py`, `build_outer_splits.py`, `build_bindingdb_external.py`
+  - `train_variable_model.py`, `train_variable_gated_fast.py`, `run_e6_e7_e8_e3_all.py`
+- **Verified Supplementary Data Manifests (`Supplementary_Data/`):**
+  - Per-protein 3D structure source & quality CSVs across 891 PDBs (`davis_protein_structure_quality.csv`, `kiba_protein_structure_quality.csv`, `chembl_protein_structure_quality.csv`)
+  - Reconstructed 337-compound EGFR overlap table (`egfr_337_matched_compounds.csv`)
+  - Full-convergence E1/E2 summary (`e1_e2_full_runs_summary.csv`), Davis 7/7 `StrucDTAGated` results (`davis_e1_gated_7variants.csv`), E6 noise & pLDDT stratification (`e6_coordinate_noise_robustness.csv`, `e6_plddt_quality_stratification.csv`), E7-A BindingDB drug-novel ErbB external evaluation (`e7_bindingdb_erbb_enrichment.csv`), and E8 outer-split 95% CIs (`e8_e2_outer_ci95.csv`).
+
+### V2 Directory Additions
+
+```text
+StrucDTA/
+|-- models/
+|   |-- strucdta_variable.py            # V2 separate E(3)-invariant dual encoders
+|   `-- strucdta_variable_gated.py      # Multi-scale gated E(3)-invariant refinement
+|-- data/
+|   |-- variable_pointcloud_dataset.py  # Variable-length masked point-cloud dataset + FPS
+|   `-- split_indices/                  # Legacy V1 fixed outer split manifests
+|-- protocol/
+|   |-- run_e0_audit.py                 # E0 provenance & hygiene orchestrator
+|   |-- audit_structure_matchers.py     # Legacy vs. strict structure matcher audit
+|   |-- audit_point_clouds.py           # Point duplication audit
+|   |-- build_strict_structure_map.py   # Deterministic 0-fallback protein matcher
+|   |-- build_variable_point_clouds.py  # Clean variable-length point-cloud builder
+|   |-- build_outer_splits.py           # 5 independent outer splits generator
+|   |-- build_bindingdb_external.py     # BindingDB human-kinase deduplicated builder
+|   |-- train_variable_model.py         # V2 full-convergence E1/E2 trainer
+|   |-- train_variable_gated_fast.py    # Fast RAM-cached StrucDTAGated trainer (O(N log N) CI)
+|   `-- run_e6_e7_e8_e3_all.py          # E6 invariance/noise/pLDDT, E7 ErbB, E8 cluster bootstrap
+|-- Supplementary_Data/                 # 10 verified audit & evaluation CSV manifests
+|-- config_e0_e3.json                   # Stage I configuration template
+`-- smoke_test.py                       # Quick V2 forward-pass & invariance sanity check
+```
+
+---
+
+## Legacy V1 Reference Snapshot
+
+The original Legacy V1 core code and matched baseline implementations are preserved below for full traceability with the isolated Legacy V1 reference tables in the manuscript:
 
 This repository contains the core implementation of **StrucDTA**, a multimodal
 drug-target affinity (DTA) model that combines drug and protein point clouds,

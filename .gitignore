@@ -6,11 +6,11 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Virtual environments and local model caches
+# Virtual environments and local pretrained model caches
 .venv/
 venv/
 env/
-models/
+data_preprocessing/models/
 .cache/
 
 # IDE and notebook state

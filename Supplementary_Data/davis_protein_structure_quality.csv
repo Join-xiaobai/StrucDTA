@@ -1,0 +1,443 @@
+dataset,protein_id,pdb_file,match_type,source_category,source_detail,pdb_id,exp_method,resolution_A,n_residues_ca,uniform_per_residue_bfactor,bfactor_or_plddt_mean,bfactor_or_plddt_median,bfactor_or_plddt_min,bfactor_or_plddt_max,pct_plddt_ge90,pct_plddt_ge70,pct_plddt_lt50
+Davis,AAK1,AAK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,270,True,96.38,97.41,71.1,98.94,95.93,100.0,0.0
+Davis,ABL1(E255K),ABL1(E255K)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,90.89,95.19,54.35,98.66,75.4,92.06,0.0
+Davis,ABL1(F317I),ABL1(F317I)-nonphosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.38,95.08,57.26,98.69,76.19,94.05,0.0
+Davis,ABL1(F317I)p,ABL1(F317I)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.38,95.08,57.26,98.69,76.19,94.05,0.0
+Davis,ABL1(F317L),ABL1(F317L)-nonphosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.05,95.14,56.6,98.68,75.4,92.46,0.0
+Davis,ABL1(F317L)p,ABL1(F317L)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.05,95.14,56.6,98.68,75.4,92.46,0.0
+Davis,ABL1(H396P),ABL1(H396P)-nonphosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.67,95.45,56.47,98.71,76.19,94.84,0.0
+Davis,ABL1(H396P)p,ABL1(H396P)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.67,95.45,56.47,98.71,76.19,94.84,0.0
+Davis,ABL1(M351T),ABL1(M351T)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,90.57,95.05,55.21,98.63,74.21,91.67,0.0
+Davis,ABL1(Q252H),ABL1(Q252H)-nonphosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.03,95.27,56.74,98.69,75.79,92.46,0.0
+Davis,ABL1(Q252H)p,ABL1(Q252H)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,91.03,95.27,56.74,98.69,75.79,92.46,0.0
+Davis,ABL1(T315I),ABL1(T315I)-nonphosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,90.22,94.87,53.56,98.63,73.02,90.48,0.0
+Davis,ABL1(T315I)p,ABL1(T315I)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,90.22,94.87,53.56,98.63,73.02,90.48,0.0
+Davis,ABL1(Y253F),ABL1(Y253F)-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,90.47,95.07,55.4,98.65,73.81,90.48,0.0
+Davis,ABL1,ABL1-nonphosphorylated.pdb,mutation_or_state_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,92.17,95.77,52.73,98.82,78.17,93.65,0.0
+Davis,ABL1p,ABL1-phosphorylated.pdb,mutation_or_state_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,92.17,95.77,52.73,98.82,78.17,93.65,0.0
+Davis,ABL2,ABL2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,91.03,94.56,52.55,98.72,74.6,93.65,0.0
+Davis,ACVR1,ACVR1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,295,True,94.08,96.69,61.04,98.87,82.03,99.32,0.0
+Davis,ACVR1B,ACVR1B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,291,True,94.69,96.32,66.99,98.88,87.29,99.66,0.0
+Davis,ACVR2A,ACVR2A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,294,True,94.06,96.55,66.58,98.9,83.33,98.3,0.0
+Davis,ACVR2B,ACVR2B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,291,True,93.17,96.08,59.63,98.87,80.41,97.59,0.0
+Davis,ACVRL1,ACVRL1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,291,True,94.49,96.49,73.53,98.87,85.22,100.0,0.0
+Davis,ADCK3,ADCK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,190,True,88.83,92.28,59.47,97.94,58.42,93.16,0.0
+Davis,ADCK4,ADCK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,233,True,90.7,94.07,59.54,97.94,69.1,96.57,0.0
+Davis,AKT1,AKT1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,90.61,93.27,62.52,98.74,71.81,96.91,0.0
+Davis,AKT2,AKT2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,91.6,93.82,65.06,98.73,71.71,99.22,0.0
+Davis,AKT3,AKT3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,90.25,93.09,57.01,98.69,69.38,96.12,0.0
+Davis,ALK,ALK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,277,True,85.34,91.11,26.41,98.43,54.87,88.09,5.42
+Davis,AMPK-alpha1,AMPK-alpha1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,92.3,94.84,70.78,98.8,72.33,100.0,0.0
+Davis,AMPK-alpha2,AMPK-alpha2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,91.07,93.76,69.86,98.79,67.19,99.6,0.0
+Davis,ANKK1,ANKK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,83.69,88.78,40.14,98.06,44.4,82.84,3.73
+Davis,ARK5,ARK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,93.7,94.79,77.34,98.55,85.32,100.0,0.0
+Davis,ASK1,ASK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,87.0,91.78,30.99,98.23,58.69,87.64,2.7
+Davis,ASK2,ASK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,85.17,90.21,32.99,97.98,50.97,86.49,3.86
+Davis,AURKA,AURKA.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,92.65,97.09,34.09,98.87,83.67,94.02,3.98
+Davis,AURKB,AURKB.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,91.5,95.32,40.3,98.77,78.88,93.23,3.19
+Davis,AURKC,AURKC.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,91.5,95.48,38.85,98.72,78.88,93.23,3.98
+Davis,AXL,AXL.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,272,True,84.98,90.05,35.55,98.69,50.0,83.82,1.47
+Davis,BIKE,BIKE.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,96.8,97.59,75.1,98.93,97.74,100.0,0.0
+Davis,BLK,BLK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,89.02,93.98,30.35,98.73,68.11,92.91,4.72
+Davis,BMPR1A,BMPR1A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,292,True,93.72,95.44,63.47,98.82,82.53,98.63,0.0
+Davis,BMPR1B,BMPR1B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,291,True,94.16,96.73,66.06,98.89,83.85,98.63,0.0
+Davis,BMPR2,BMPR2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,302,True,91.5,95.19,28.09,98.8,82.12,94.37,3.97
+Davis,BMX,BMX.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,87.53,92.41,33.48,98.85,62.93,87.64,3.47
+Davis,BRAF,BRAF.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,87.27,92.63,31.03,98.72,62.07,90.04,5.75
+Davis,BRAF(V600E),BRAF(V600E).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,261,True,87.92,93.64,27.44,98.61,68.2,91.19,6.13
+Davis,BRK,BRK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,91.13,93.87,59.91,98.81,66.67,97.25,0.0
+Davis,BRSK1,BRSK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,89.27,92.55,53.12,98.45,65.08,93.65,0.0
+Davis,BRSK2,BRSK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,88.68,92.2,48.67,98.53,62.3,92.06,0.4
+Davis,BTK,BTK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,91.41,95.0,64.86,98.89,68.5,98.82,0.0
+Davis,CAMK1,CAMK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,87.55,92.11,35.29,98.84,57.59,87.16,4.67
+Davis,CAMK1D,CAMK1D.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,87.55,92.2,29.43,98.82,60.7,90.66,5.45
+Davis,CAMK1G,CAMK1G.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,86.61,91.87,30.03,98.75,60.0,87.06,3.53
+Davis,CAMK2A,CAMK2A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,94.7,96.53,69.1,98.89,87.26,99.61,0.0
+Davis,CAMK2B,CAMK2B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,94.6,96.43,67.85,98.9,86.49,99.23,0.0
+Davis,CAMK2D,CAMK2D.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,94.58,96.59,66.27,98.89,86.49,99.23,0.0
+Davis,CAMK2G,CAMK2G.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,94.46,96.29,66.76,98.89,86.1,99.23,0.0
+Davis,CAMK4,CAMK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,88.59,95.19,31.5,98.79,70.98,87.45,5.1
+Davis,CAMKK1,CAMKK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,282,True,89.39,94.27,33.74,98.86,72.34,90.43,4.61
+Davis,CAMKK2,CAMKK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,282,True,90.04,94.95,36.05,98.86,74.11,89.72,3.19
+Davis,CASK,CASK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,91.42,93.85,55.42,98.58,70.94,96.98,0.0
+Davis,CDC2L1,CDC2L1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,286,True,88.18,92.12,52.93,98.58,63.64,90.56,0.0
+Davis,CDC2L2,CDC2L2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,221,True,85.55,91.03,43.0,98.5,56.11,83.26,1.36
+Davis,CDC2L5,CDC2L5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,294,True,92.76,96.09,60.0,98.86,81.29,94.9,0.0
+Davis,CDK11,CDK11.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,315,True,90.44,95.43,44.92,98.86,75.24,90.48,0.32
+Davis,CDK2,CDK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,283,True,88.3,94.12,27.73,98.81,71.73,88.34,5.65
+Davis,CDK3,CDK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,283,True,89.22,93.39,43.51,98.77,67.49,90.81,1.41
+Davis,CDK4-cyclinD1,CDK4-cyclinD1.pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,585,True,85.89,92.98,29.23,97.38,67.52,85.47,8.72
+Davis,CDK4-cyclinD3,CDK4-cyclinD3.pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,582,True,86.91,93.8,28.12,97.68,74.4,86.94,8.93
+Davis,CDK5,CDK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,283,True,91.64,95.43,56.84,98.78,77.03,93.29,0.0
+Davis,CDK7,CDK7.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,284,True,87.29,93.69,31.06,98.91,70.07,85.56,7.39
+Davis,CDK8,CDK8.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,315,True,90.77,95.88,43.02,98.89,75.56,90.79,0.32
+Davis,CDK9,CDK9.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,297,True,93.82,96.95,61.37,98.9,84.51,95.96,0.0
+Davis,CDKL1,CDKL1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,284,True,91.6,95.92,37.08,98.81,79.93,94.37,3.87
+Davis,CDKL2,CDKL2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,284,True,90.18,94.99,29.18,98.85,75.35,91.9,5.63
+Davis,CDKL3,CDKL3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,283,True,90.63,94.77,40.54,98.75,79.51,92.23,3.53
+Davis,CDKL5,CDKL5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,90.86,95.36,46.6,98.81,74.74,93.68,2.11
+Davis,CHEK1,CHEK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,93.05,95.62,55.31,98.91,77.82,97.67,0.0
+Davis,CHEK2,CHEK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,85.3,91.43,43.81,98.79,54.68,83.9,3.0
+Davis,CIT,CIT.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,89.28,91.97,57.21,97.49,62.5,95.08,0.0
+Davis,CLK1,CLK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,317,True,96.35,97.48,82.9,98.91,96.85,100.0,0.0
+Davis,CLK2,CLK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,317,True,96.57,97.31,84.27,98.91,97.16,100.0,0.0
+Davis,CLK3,CLK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,317,True,96.04,96.79,81.85,98.89,95.9,100.0,0.0
+Davis,CLK4,CLK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,317,True,96.16,97.16,84.36,98.9,95.9,100.0,0.0
+Davis,CSF1R,CSF1R.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,74.03,84.26,23.9,97.98,34.65,69.6,23.4
+Davis,CSK,CSK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,92.37,96.03,56.08,98.94,77.25,95.29,0.0
+Davis,CSNK1A1,CSNK1A1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,96.94,98.05,69.19,98.93,97.03,99.63,0.0
+Davis,CSNK1A1L,CSNK1A1L.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,96.78,97.95,67.0,98.92,97.4,99.63,0.0
+Davis,CSNK1D,CSNK1D.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,96.55,98.01,70.35,98.94,95.54,100.0,0.0
+Davis,CSNK1E,CSNK1E.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,96.02,97.82,66.79,98.93,94.05,99.63,0.0
+Davis,CSNK1G1,CSNK1G1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,272,True,95.95,97.45,61.89,98.93,93.75,98.9,0.0
+Davis,CSNK1G2,CSNK1G2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,271,True,96.04,97.44,62.85,98.93,94.46,98.89,0.0
+Davis,CSNK1G3,CSNK1G3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,271,True,95.96,97.51,63.46,98.91,94.83,98.89,0.0
+Davis,CSNK2A1,CSNK2A1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,286,True,97.44,98.18,86.87,98.94,99.3,100.0,0.0
+Davis,CSNK2A2,CSNK2A2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,286,True,97.36,98.15,87.11,98.93,97.55,100.0,0.0
+Davis,CTK,CTK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,248,True,90.51,94.9,49.74,98.85,75.81,91.53,0.81
+Davis,DAPK1,DAPK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,87.66,90.47,42.32,97.03,52.47,95.44,0.76
+Davis,DAPK2,DAPK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,95.45,96.86,79.06,98.85,93.16,100.0,0.0
+Davis,DAPK3,DAPK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,92.55,94.31,65.1,98.56,75.29,98.1,0.0
+Davis,DCAMKL1,DCAMKL1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,91.88,93.83,54.87,98.82,71.32,98.06,0.0
+Davis,DCAMKL2,DCAMKL2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,92.33,93.93,73.0,98.74,72.48,100.0,0.0
+Davis,DCAMKL3,DCAMKL3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,94.18,95.72,67.29,98.8,84.88,99.61,0.0
+Davis,DDR1,DDR1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,296,True,87.62,92.44,34.03,98.72,62.84,90.2,4.05
+Davis,DDR2,DDR2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,287,True,85.64,90.56,41.58,98.6,53.66,85.71,2.09
+Davis,DLK,DLK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,242,True,90.14,94.83,36.91,98.73,72.31,91.74,4.13
+Davis,DMPK,DMPK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,92.98,95.15,64.46,98.71,81.41,98.51,0.0
+Davis,DMPK2,DMPK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,90.56,92.36,59.01,97.93,69.66,98.13,0.0
+Davis,DRAK1,DRAK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,92.16,95.31,59.6,98.72,78.54,96.17,0.0
+Davis,DRAK2,DRAK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,94.73,96.78,59.61,98.83,88.89,98.85,0.0
+Davis,DYRK1A,DYRK1A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,321,True,96.21,97.96,60.2,98.94,94.39,98.44,0.0
+Davis,DYRK1B,DYRK1B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,321,True,95.52,97.28,56.7,98.92,93.15,98.44,0.0
+Davis,DYRK2,DYRK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,314,True,97.25,97.99,87.39,98.95,98.09,100.0,0.0
+Davis,EGFR,EGFR.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,84.22,88.96,33.27,98.18,45.15,85.07,4.85
+Davis,EGFR(E746A750del),EGFR(E746-A750del).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,263,True,91.93,95.69,67.49,98.85,71.86,97.34,0.0
+Davis,EGFR(G719C),EGFR(G719C).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,90.76,95.37,56.52,98.83,70.9,93.28,0.0
+Davis,EGFR(G719S),EGFR(G719S).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,89.54,94.69,56.72,98.8,67.91,88.43,0.0
+Davis,EGFR(L747E749del),"EGFR(L747-E749del, A750P).pdb",mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,265,True,91.01,95.29,64.57,98.83,69.43,94.72,0.0
+Davis,EGFR(L747S752del),"EGFR(L747-S752del, P753S).pdb",mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,262,True,91.92,95.31,66.19,98.84,72.14,98.09,0.0
+Davis,EGFR(L747T751del),"EGFR(L747-T751del,Sins).pdb",mutation_or_state_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,263,True,91.07,95.21,64.67,98.83,70.72,95.06,0.0
+Davis,EGFR(L858R),EGFR(L858R).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,89.67,94.86,52.27,98.81,68.28,88.06,0.0
+Davis,EGFR(L858RT790M),"EGFR(L858R,T790M).pdb",normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,89.88,95.06,54.59,98.82,68.66,89.18,0.0
+Davis,EGFR(L861Q),EGFR(L861Q).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,89.79,94.83,55.86,98.81,68.28,89.55,0.0
+Davis,EGFR(S752I759del),EGFR(S752-I759del).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,260,True,92.28,95.73,60.06,98.85,74.23,97.31,0.0
+Davis,EGFR(T790M),EGFR(T790M).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,87.78,94.22,32.14,98.8,65.67,86.19,4.1
+Davis,EIF2AK1,EIF2AK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,417,True,64.41,79.94,21.99,97.82,35.73,55.16,40.29
+Davis,EPHA1,EPHA1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,85.5,91.07,31.4,98.5,52.87,88.89,4.98
+Davis,EPHA2,EPHA2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,85.55,91.17,32.49,98.53,52.09,89.35,6.46
+Davis,EPHA3,EPHA3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.83,92.34,28.49,98.62,62.98,90.46,6.49
+Davis,EPHA4,EPHA4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.82,91.88,25.76,98.49,61.45,91.22,5.73
+Davis,EPHA5,EPHA5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.49,91.39,28.85,98.52,57.63,91.22,6.49
+Davis,EPHA6,EPHA6.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,314,True,76.71,87.08,26.33,98.44,42.36,72.93,19.11
+Davis,EPHA7,EPHA7.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.89,91.47,30.4,98.62,58.02,91.22,6.49
+Davis,EPHA8,EPHA8.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,84.24,89.56,29.13,98.36,48.09,85.5,6.87
+Davis,EPHB1,EPHB1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,87.82,92.47,37.89,98.72,61.36,90.53,5.68
+Davis,EPHB2,EPHB2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,86.01,91.04,25.5,98.58,56.06,90.53,6.82
+Davis,EPHB3,EPHB3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,84.79,90.28,26.33,98.63,51.52,88.26,7.2
+Davis,EPHB4,EPHB4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,84.44,91.38,27.03,98.6,58.95,86.32,11.23
+Davis,EPHB6,EPHB6.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,250,True,88.98,91.62,31.89,98.38,60.4,94.8,1.6
+Davis,ERBB2,ERBB2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,83.99,88.87,37.21,98.13,44.03,85.07,5.22
+Davis,ERBB3,ERBB3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,88.09,91.62,50.94,98.51,62.4,91.47,0.0
+Davis,ERBB4,ERBB4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,86.35,90.13,53.03,98.06,50.75,86.94,0.0
+Davis,ERK1,ERK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,289,True,93.19,96.27,49.39,98.93,83.04,96.54,0.35
+Davis,ERK2,ERK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,289,True,91.83,95.91,38.93,98.95,80.28,92.73,2.42
+Davis,ERK3,ERK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,297,True,87.6,92.07,43.66,98.68,58.25,89.23,2.02
+Davis,ERK4,ERK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,293,True,87.52,92.0,41.05,98.67,60.75,89.08,2.73
+Davis,ERK5,ERK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,293,True,91.84,94.91,51.0,98.89,78.16,93.17,0.0
+Davis,ERK8,ERK8.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,292,True,88.13,92.74,35.79,98.51,66.1,90.41,4.11
+Davis,ERN1,ERN1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,89.45,93.43,54.16,98.62,64.89,91.6,0.0
+Davis,FAK,FAK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,87.64,93.1,38.26,98.76,64.48,88.8,4.63
+Davis,FER,FER.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,91.5,94.6,53.43,98.79,74.8,96.85,0.0
+Davis,FES,FES.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,94.23,96.49,57.12,98.84,85.11,97.33,0.0
+Davis,FGFR1,FGFR1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,290,True,86.9,92.25,38.93,98.72,58.97,87.24,4.14
+Davis,FGFR2,FGFR2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,290,True,86.79,92.69,37.03,98.75,62.07,86.21,5.86
+Davis,FGFR3,FGFR3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,290,True,85.38,91.26,31.13,98.65,55.86,85.86,6.9
+Davis,FGFR3(G697C),FGFR3(G697C).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,290,True,87.15,93.31,27.47,98.78,64.83,86.55,6.21
+Davis,FGFR4,FGFR4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,289,True,85.17,91.39,31.62,98.66,56.75,85.47,7.61
+Davis,FGR,FGR.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,91.84,95.15,48.4,98.79,78.35,94.88,0.79
+Davis,FLT1,FLT1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,332,True,73.52,83.38,24.38,97.67,30.72,70.18,22.29
+Davis,FLT3,FLT3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,334,True,80.0,91.04,26.29,98.64,55.39,75.15,15.57
+Davis,FLT3(D835H),FLT3(D835H).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,334,True,81.33,92.44,29.36,98.76,58.98,75.45,15.27
+Davis,FLT3(D835Y),FLT3(D835Y).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,334,True,79.78,90.87,30.65,98.69,54.19,73.95,17.07
+Davis,FLT3(ITD),FLT3(ITD).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,334,True,80.34,91.47,30.29,98.7,56.59,74.25,15.87
+Davis,FLT3(K663Q),FLT3(K663Q).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,334,True,80.3,91.57,29.24,98.7,57.49,73.65,15.27
+Davis,FLT3(N841I),FLT3(N841I).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,334,True,80.15,91.56,28.68,98.67,56.29,73.65,15.57
+Davis,FLT3(R834Q),FLT3(R834Q).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,334,True,80.68,91.57,29.23,98.68,57.78,74.55,15.27
+Davis,FLT4,FLT4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,77.71,85.74,24.67,97.91,32.83,75.99,13.37
+Davis,FRK,FRK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,89.1,93.95,31.61,98.88,70.93,91.47,4.26
+Davis,FYN,FYN.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,90.87,93.97,47.79,98.83,74.41,94.09,0.39
+Davis,GAK,GAK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,275,True,91.13,92.62,67.05,98.29,66.91,99.27,0.0
+Davis,GCN2(KinDom2S808G),"GCN2(Kin.Dom.2,S808G).pdb",normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,412,True,66.4,81.94,23.59,98.15,39.32,56.31,39.32
+Davis,GRK1,GRK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,95.79,96.69,78.16,98.91,94.36,100.0,0.0
+Davis,GRK4,GRK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,95.66,96.48,77.97,98.82,93.92,100.0,0.0
+Davis,GRK7,GRK7.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,94.66,95.81,69.53,98.79,90.91,99.62,0.0
+Davis,GSK3A,GSK3A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,96.01,97.51,68.81,98.96,91.93,99.65,0.0
+Davis,GSK3B,GSK3B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,95.94,97.7,74.41,98.95,91.58,100.0,0.0
+Davis,HCK,HCK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,92.19,96.35,45.66,98.86,80.31,94.49,2.76
+Davis,HIPK1,HIPK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,93.39,95.49,59.88,98.86,83.59,98.48,0.0
+Davis,HIPK2,HIPK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,94.1,96.5,68.88,98.91,82.98,99.39,0.0
+Davis,HIPK3,HIPK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,93.98,96.25,56.86,98.9,85.11,98.78,0.0
+Davis,HIPK4,HIPK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,337,True,92.67,95.04,51.0,98.89,80.42,97.03,0.0
+Davis,HPK1,HPK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,82.27,88.72,33.0,98.46,47.67,77.13,8.14
+Davis,HUNK,HUNK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,88.89,93.54,39.21,98.3,69.5,92.28,3.86
+Davis,ICK,ICK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,281,True,91.13,93.65,46.06,98.57,78.29,95.02,0.71
+Davis,IGF1R,IGF1R.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,276,True,82.78,88.71,30.11,97.78,44.57,84.42,6.16
+Davis,IKK-alpha,IKK-alpha.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,288,True,87.01,91.75,35.37,98.52,59.03,90.28,5.21
+Davis,IKK-beta,IKK-beta.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,286,True,91.4,95.42,40.1,98.79,76.92,93.01,0.7
+Davis,IKK-epsilon,IKK-epsilon.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,307,True,90.97,94.43,57.6,98.73,70.36,95.11,0.0
+Davis,INSR,INSR.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,276,True,83.36,88.86,29.19,97.21,44.2,87.68,5.8
+Davis,INSRR,INSRR.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,276,True,82.31,88.6,31.44,97.22,39.49,83.33,5.8
+Davis,IRAK1,IRAK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,310,True,86.47,94.01,28.89,98.79,66.45,86.13,6.45
+Davis,IRAK3,IRAK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,288,True,89.9,94.06,44.85,98.81,69.79,91.32,1.04
+Davis,IRAK4,IRAK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,91.4,95.0,47.33,98.81,73.61,94.05,0.37
+Davis,ITK,ITK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,87.94,92.29,45.99,98.82,60.47,90.12,1.58
+Davis,JAK1(JH1domain-catalytic),JAK1(JH1domain-catalytic).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,279,True,90.85,93.83,51.07,98.58,74.19,94.62,0.0
+Davis,JAK1(JH2domain-pseudokinase),JAK1(JH2domain-pseudokinase).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,273,True,88.89,91.64,50.04,97.91,60.44,95.24,0.0
+Davis,JAK2(JH1domain-catalytic),JAK2(JH1domain-catalytic).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,276,True,92.19,94.23,68.42,98.52,77.9,99.28,0.0
+Davis,JAK3(JH1domain-catalytic),JAK3(JH1domain-catalytic).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,290,True,89.93,93.65,29.97,98.52,73.79,94.48,2.41
+Davis,JNK1,JNK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,296,True,90.6,94.25,29.56,98.8,77.03,93.58,3.72
+Davis,JNK2,JNK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,296,True,90.13,94.0,32.13,98.76,72.64,93.24,3.72
+Davis,JNK3,JNK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,296,True,90.9,94.83,26.42,98.81,83.11,94.26,4.39
+Davis,KIT,KIT.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,349,True,75.86,87.95,21.82,98.23,41.83,70.49,19.77
+Davis,KIT(A829P),KIT(A829P).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,78.2,91.67,28.1,98.75,56.45,72.49,22.92
+Davis,KIT(D816H),KIT(D816H).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,78.47,91.68,26.77,98.71,55.3,72.49,20.06
+Davis,KIT(D816V),KIT(D816V).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,79.08,92.4,29.37,98.72,57.59,72.49,20.63
+Davis,KIT(L576P),KIT(L576P).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,79.05,91.67,26.24,98.72,55.59,72.49,18.91
+Davis,KIT(V559D),KIT(V559D).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,79.05,91.67,26.24,98.72,55.59,72.49,18.91
+Davis,KIT(V559D-T670I),"KIT(V559D,T670I).pdb",normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,79.37,92.15,26.9,98.73,57.31,72.78,18.91
+Davis,KIT(V559D-V654A),"KIT(V559D,V654A).pdb",normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,349,True,79.09,91.92,27.44,98.71,56.45,72.49,19.77
+Davis,LATS1,LATS1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,306,True,81.91,90.52,30.45,98.21,52.61,78.1,11.11
+Davis,LATS2,LATS2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,306,True,81.91,90.88,32.12,98.22,53.59,78.1,13.4
+Davis,LCK,LCK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,89.68,94.19,40.38,98.81,71.26,91.34,3.94
+Davis,LIMK1,LIMK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,87.07,92.97,39.64,98.87,62.78,89.47,6.77
+Davis,LIMK2,LIMK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,278,True,84.36,92.63,33.84,98.71,60.07,79.5,7.19
+Davis,LKB1,LKB1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,95.77,96.98,77.01,98.91,92.34,100.0,0.0
+Davis,LOK,LOK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,85.76,91.37,32.32,98.22,57.92,87.64,5.41
+Davis,LRRK2,LRRK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,81.06,85.5,50.64,97.11,30.77,80.0,0.0
+Davis,LRRK2(G2019S),LRRK2(G2019S).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,260,True,89.01,92.67,49.58,98.31,60.77,91.92,0.38
+Davis,LTK,LTK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,277,True,85.39,90.42,24.88,98.64,54.51,88.81,4.33
+Davis,LYN,LYN.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,90.83,94.98,41.86,98.81,74.51,92.94,3.53
+Davis,LZK,LZK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,242,True,89.46,93.97,36.06,98.64,71.07,91.74,4.55
+Davis,MAK,MAK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,281,True,90.12,94.41,35.9,98.61,75.44,92.53,3.56
+Davis,MAP3K1,MAP3K1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,88.12,91.92,40.08,98.28,59.4,93.98,1.88
+Davis,MAP3K15,MAP3K15.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,86.2,90.9,33.32,97.89,55.64,88.72,3.11
+Davis,MAP3K2,MAP3K2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,89.6,94.12,35.67,98.56,67.05,93.49,2.3
+Davis,MAP3K3,MAP3K3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,89.92,93.96,36.19,98.42,68.58,93.49,2.68
+Davis,MAP3K4,MAP3K4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,83.17,88.27,41.95,97.48,41.7,79.15,3.47
+Davis,MAP4K2,MAP4K2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,86.25,91.38,36.92,98.53,57.75,86.82,5.04
+Davis,MAP4K3,MAP4K3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,87.39,91.7,39.1,98.76,60.47,89.53,2.71
+Davis,MAP4K4,MAP4K4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,85.87,92.24,32.0,98.52,61.13,86.79,6.42
+Davis,MAP4K5,MAP4K5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,86.34,91.47,43.51,98.67,54.65,85.66,1.94
+Davis,MAPKAPK2,MAPKAPK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.91,94.78,30.86,98.78,73.66,82.82,8.4
+Davis,MAPKAPK5,MAPKAPK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,283,True,81.81,90.9,34.16,98.08,51.24,76.33,9.89
+Davis,MARK1,MARK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,92.41,94.77,68.09,98.6,73.81,99.6,0.0
+Davis,MARK2,MARK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,92.29,94.82,66.74,98.61,73.41,99.6,0.0
+Davis,MARK3,MARK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,92.19,94.88,66.66,98.64,73.41,99.6,0.0
+Davis,MARK4,MARK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,91.93,94.35,70.12,98.47,72.62,100.0,0.0
+Davis,MAST1,MAST1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,274,True,85.11,90.39,33.58,97.91,53.65,86.5,6.93
+Davis,MEK1,MEK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,294,True,87.81,93.9,38.89,98.72,68.37,87.76,5.78
+Davis,MEK2,MEK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,298,True,87.46,94.09,31.69,98.68,72.82,86.91,8.72
+Davis,MEK3,MEK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.79,92.51,43.35,98.67,56.87,88.17,1.53
+Davis,MEK4,MEK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,89.65,94.1,49.2,98.91,63.91,91.73,0.38
+Davis,MEK5,MEK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,244,True,87.13,91.97,38.77,98.5,58.2,89.75,4.1
+Davis,MEK6,MEK6.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,86.98,92.08,41.35,98.82,58.02,85.11,1.53
+Davis,MELK,MELK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,90.58,94.68,46.81,98.81,69.17,93.28,0.79
+Davis,MERTK,MERTK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,272,True,87.15,91.62,35.56,98.73,58.09,87.5,1.1
+Davis,MET,MET.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,83.44,88.58,31.08,98.13,41.79,85.45,5.97
+Davis,MET(M1250T),MET(M1250T).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,87.57,93.71,36.17,98.81,62.69,88.06,4.1
+Davis,MET(Y1235D),MET(Y1235D).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,268,True,88.68,94.19,39.04,98.82,68.28,88.43,2.24
+Davis,MINK,MINK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,86.12,92.22,31.92,98.43,61.13,87.55,5.66
+Davis,MKK7,MKK7.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,86.81,91.92,35.77,98.78,60.92,89.27,5.75
+Davis,MKNK1,MKNK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,326,True,77.07,88.75,25.57,98.81,47.85,73.01,23.01
+Davis,MKNK2,MKNK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,305,True,84.16,91.8,26.55,98.69,57.38,83.61,12.46
+Davis,MLCK,MLCK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,93.17,95.16,59.78,98.68,83.2,97.27,0.0
+Davis,MLK1,MLK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,87.74,92.05,32.19,98.47,63.57,92.19,4.83
+Davis,MLK2,MLK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,87.94,92.32,35.82,98.37,64.26,91.63,4.18
+Davis,MLK3,MLK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,88.03,92.53,36.44,98.35,60.46,92.78,4.56
+Davis,MRCKA,MRCKA.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,92.29,93.93,66.73,98.14,81.27,98.88,0.0
+Davis,MRCKB,MRCKB.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,92.44,94.25,65.3,98.22,81.65,98.5,0.0
+Davis,MST1,MST1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,89.69,95.29,37.27,98.92,72.22,91.27,5.95
+Davis,MST1R,MST1R.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,84.73,90.13,27.34,98.23,51.14,88.26,6.06
+Davis,MST2,MST2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,89.59,95.17,38.64,98.89,72.22,90.87,5.56
+Davis,MST3,MST3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,90.02,95.71,34.96,98.92,73.71,92.43,5.98
+Davis,MST4,MST4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,90.04,95.2,38.24,98.9,73.71,92.03,6.37
+Davis,MTOR,MTOR.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,335,True,76.22,84.78,25.97,94.03,16.42,78.21,15.52
+Davis,MUSK,MUSK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,282,True,81.79,88.47,30.51,98.59,43.26,82.27,9.57
+Davis,MYLK,MYLK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,77.84,82.57,37.65,95.0,17.19,73.83,4.3
+Davis,MYLK2,MYLK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,92.81,95.13,61.63,98.7,83.2,96.48,0.0
+Davis,MYLK4,MYLK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,93.98,96.24,65.45,98.84,85.55,97.66,0.0
+Davis,MYO3A,MYO3A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,85.77,89.83,37.64,97.64,48.69,87.64,1.5
+Davis,MYO3B,MYO3B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,84.05,90.3,37.5,98.02,51.69,82.02,3.75
+Davis,NDR1,NDR1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,294,True,89.31,92.39,50.92,98.75,60.54,94.56,0.0
+Davis,NDR2,NDR2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,294,True,88.98,92.37,47.55,98.84,60.54,95.58,0.68
+Davis,NEK1,NEK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,87.67,93.1,34.14,98.37,64.31,91.37,5.49
+Davis,NEK11,NEK11.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,85.15,91.41,30.72,98.36,55.21,83.78,4.63
+Davis,NEK2,NEK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,87.26,92.94,33.24,98.6,64.39,87.88,4.92
+Davis,NEK3,NEK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,88.66,93.51,46.23,98.43,62.6,90.94,1.57
+Davis,NEK4,NEK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,87.52,92.94,33.3,98.18,64.06,91.02,5.47
+Davis,NEK5,NEK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,87.31,92.49,38.52,98.75,62.11,90.23,5.47
+Davis,NEK6,NEK6.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,88.99,93.94,33.66,98.77,66.54,91.35,3.76
+Davis,NEK7,NEK7.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,89.75,94.76,37.09,98.76,68.42,92.48,3.76
+Davis,NEK9,NEK9.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,87.02,89.99,43.79,98.0,49.81,91.83,1.17
+Davis,NIM1,NIM1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,93.98,96.12,66.68,98.71,84.13,99.6,0.0
+Davis,NLK,NLK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,290,True,92.05,94.22,50.36,98.89,77.59,95.86,0.0
+Davis,OSR1,OSR1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,275,True,86.84,92.95,26.9,98.78,63.27,88.36,4.36
+Davis,p38-alpha,p38-alpha.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,89.67,93.61,37.35,98.86,70.18,92.63,2.11
+Davis,p38-beta,p38-beta.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,90.63,94.29,37.27,98.69,78.6,93.33,3.51
+Davis,p38-delta,p38-delta.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,284,True,89.97,93.88,34.91,98.81,70.07,93.31,3.17
+Davis,p38-gamma,p38-gamma.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,90.54,94.15,35.22,98.65,76.84,93.68,2.81
+Davis,PAK1,PAK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,93.52,95.73,70.46,98.85,78.57,100.0,0.0
+Davis,PAK2,PAK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,93.24,95.32,68.77,98.84,78.49,99.6,0.0
+Davis,PAK3,PAK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,93.72,95.87,72.06,98.88,79.37,100.0,0.0
+Davis,PAK4,PAK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,95.14,96.66,74.29,98.91,88.1,100.0,0.0
+Davis,PAK6,PAK6.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,95.48,96.66,75.76,98.91,92.86,100.0,0.0
+Davis,PAK7,PAK7.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,95.29,96.68,75.16,98.91,89.29,100.0,0.0
+Davis,PCTK1,PCTK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,282,True,87.43,94.3,28.55,98.86,68.09,86.17,5.67
+Davis,PCTK2,PCTK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,282,True,87.59,93.9,32.46,98.81,68.79,86.88,5.32
+Davis,PCTK3,PCTK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,282,True,86.73,93.07,28.05,98.63,66.31,86.52,5.67
+Davis,PDGFRA,PDGFRA.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,362,True,74.48,87.56,24.37,98.07,41.99,68.78,23.2
+Davis,PDGFRB,PDGFRB.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,363,True,74.13,86.97,24.85,98.36,39.94,68.6,22.87
+Davis,PDPK1,PDPK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,92.83,95.71,52.89,98.78,80.84,96.55,0.0
+Davis,PFCDPK1(Pfalciparum),PFCDPK1(P.falciparum).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,270,True,91.36,95.44,45.43,98.87,79.63,92.22,1.11
+Davis,PFPK5(Pfalciparum),PFPK5(P.falciparum).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,281,True,89.75,94.68,30.34,98.77,74.38,91.1,2.85
+Davis,PFTAIRE2,PFTAIRE2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,87.07,92.3,34.78,98.76,60.0,89.82,4.21
+Davis,PFTK1,PFTK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,285,True,88.01,93.77,28.33,98.81,70.18,89.12,5.61
+Davis,PHKG1,PHKG1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,95.23,96.3,79.25,98.84,92.57,100.0,0.0
+Davis,PHKG2,PHKG2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,94.09,96.36,55.49,98.89,86.94,98.51,0.0
+Davis,PIK3C2B,PIK3C2B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,88.53,91.27,48.81,98.09,58.49,95.09,0.38
+Davis,PIK3C2G,PIK3C2G.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,85.36,90.34,39.87,97.89,53.58,85.28,3.02
+Davis,PIK3CA,PIK3CA.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,272,True,89.09,95.12,29.31,98.81,73.9,86.4,1.84
+Davis,PIK3CA(C420R),PIK3CA(C420R).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,85.1,92.69,32.17,98.34,63.24,81.99,7.35
+Davis,PIK3CA(E542K),PIK3CA(E542K).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,85.1,92.69,32.17,98.34,63.24,81.99,7.35
+Davis,PIK3CA(E545A),PIK3CA(E545A).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,85.1,92.69,32.17,98.34,63.24,81.99,7.35
+Davis,PIK3CA(E545K),PIK3CA(E545K).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,85.1,92.69,32.17,98.34,63.24,81.99,7.35
+Davis,PIK3CA(H1047L),PIK3CA(H1047L).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,86.58,92.62,34.34,98.38,60.29,83.82,3.31
+Davis,PIK3CA(H1047Y),PIK3CA(H1047Y).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,86.52,92.72,33.94,98.4,63.97,82.72,3.68
+Davis,PIK3CA(I800L),PIK3CA(I800L).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,84.28,91.91,31.13,98.27,59.19,81.25,9.19
+Davis,PIK3CA(M1043I),PIK3CA(M1043I).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,84.65,91.95,31.06,98.41,63.24,81.62,9.19
+Davis,PIK3CA(Q546K),PIK3CA(Q546K).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,272,True,85.1,92.69,32.17,98.34,63.24,81.99,7.35
+Davis,PIK3CB,PIK3CB.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,89.88,93.3,56.6,98.58,67.16,94.4,0.0
+Davis,PIK3CD,PIK3CD.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,268,True,85.97,90.99,42.24,98.64,54.85,85.07,1.49
+Davis,PIK3CG,PIK3CG.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,246,True,92.98,95.77,61.98,98.61,79.27,97.56,0.0
+Davis,PIK4CB,PIK4CB.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,208,True,92.89,95.83,52.06,98.69,80.77,95.67,0.0
+Davis,PIM1,PIM1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,97.42,98.26,74.84,98.93,97.23,100.0,0.0
+Davis,PIM2,PIM2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,96.62,97.73,74.67,98.94,95.69,100.0,0.0
+Davis,PIM3,PIM3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,95.7,97.37,60.76,98.92,92.52,98.03,0.0
+Davis,PIP5K1A,PIP5K1A.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,369,True,84.32,93.24,28.16,98.63,66.94,79.13,9.49
+Davis,PIP5K1C,PIP5K1C.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,369,True,84.32,93.24,28.5,98.63,68.83,80.22,11.65
+Davis,PIP5K2B,PIP5K2B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,378,True,87.62,94.47,29.48,98.72,73.28,88.36,7.41
+Davis,PIP5K2C,PIP5K2C.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,378,True,85.23,93.68,28.24,98.46,66.4,82.8,7.94
+Davis,PKAC-alpha,PKAC-alpha.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,97.48,98.14,80.49,98.94,98.82,100.0,0.0
+Davis,PKAC-beta,PKAC-beta.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,97.46,98.0,82.72,98.95,98.82,100.0,0.0
+Davis,PKMYT1,PKMYT1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,250,True,94.97,96.9,49.74,98.87,92.8,98.4,0.4
+Davis,PKN1,PKN1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,91.84,93.87,54.97,98.61,72.69,97.69,0.0
+Davis,PKN2,PKN2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,92.11,93.63,62.81,98.53,74.23,98.46,0.0
+Davis,PKNB(Mtuberculosis),PKNB(M.tuberculosis).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,86.78,93.26,30.5,98.42,64.39,90.91,7.2
+Davis,PLK1,PLK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,95.26,96.94,70.12,98.89,89.33,100.0,0.0
+Davis,PLK2,PLK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,93.96,96.18,65.68,98.84,81.42,99.6,0.0
+Davis,PLK3,PLK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,253,True,95.01,96.94,66.38,98.83,86.56,99.6,0.0
+Davis,PLK4,PLK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,90.92,93.78,54.73,97.98,75.2,95.28,0.0
+Davis,PRKCD,PRKCD.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,92.54,94.68,66.75,98.72,76.47,98.04,0.0
+Davis,PRKCE,PRKCE.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,92.63,94.14,56.57,98.72,74.71,98.85,0.0
+Davis,PRKCH,PRKCH.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,92.06,94.53,54.78,98.85,75.77,98.46,0.0
+Davis,PRKCI,PRKCI.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,92.11,95.13,55.16,98.86,76.21,95.91,0.0
+Davis,PRKCQ,PRKCQ.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,93.05,95.31,54.22,98.82,77.65,98.43,0.0
+Davis,PRKD1,PRKD1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,81.79,86.76,37.64,98.42,40.47,75.49,2.33
+Davis,PRKD2,PRKD2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,83.76,87.14,43.3,98.68,41.63,84.05,1.17
+Davis,PRKD3,PRKD3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,82.73,87.58,37.07,98.45,42.41,78.99,2.33
+Davis,PRKG1,PRKG1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,93.14,95.37,66.99,98.84,77.69,99.62,0.0
+Davis,PRKG2,PRKG2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,92.92,94.82,69.33,98.81,79.54,99.61,0.0
+Davis,PRKR,PRKR.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,272,True,89.14,94.33,45.18,98.58,73.53,89.34,3.68
+Davis,PRKX,PRKX.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,96.04,96.95,82.14,98.87,94.9,100.0,0.0
+Davis,PRP4,PRP4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,320,True,92.33,94.2,64.87,98.16,79.06,99.06,0.0
+Davis,PYK2,PYK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,86.9,92.42,33.4,98.58,61.78,87.26,5.02
+Davis,QSK,QSK.pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,252,True,95.66,96.38,77.13,98.72,94.84,100.0,0.0
+Davis,RAF1,RAF1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,88.07,92.45,39.05,98.5,65.13,91.57,2.68
+Davis,RET,RET.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,293,True,82.86,91.06,27.49,98.55,54.95,83.28,12.29
+Davis,RET(M918T),RET(M918T).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,293,True,85.07,92.82,25.1,98.77,61.43,83.28,9.22
+Davis,RET(V804L),RET(V804L).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,293,True,84.97,92.9,29.32,98.76,62.12,83.62,10.92
+Davis,RET(V804M),RET(V804M).pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,293,True,84.98,93.29,24.23,98.76,61.43,83.62,10.24
+Davis,RIOK1,RIOK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,300,True,85.83,91.65,34.78,98.39,56.33,88.67,2.33
+Davis,RIOK2,RIOK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,176,True,86.05,91.77,38.45,96.34,61.36,89.2,9.09
+Davis,RIOK3,RIOK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,83.78,92.41,36.05,97.94,57.62,79.18,8.18
+Davis,RIPK1,RIPK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,273,True,88.16,91.85,46.67,98.81,59.34,90.84,2.93
+Davis,RIPK2,RIPK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,277,True,87.57,95.17,31.72,98.81,69.31,85.56,7.58
+Davis,RIPK4,RIPK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,78.34,84.7,24.7,95.82,23.02,75.85,7.55
+Davis,RIPK5,RIPK5.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,255,True,91.55,93.49,65.94,98.57,70.59,99.22,0.0
+Davis,ROCK1,ROCK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,90.64,93.32,56.34,98.18,71.86,96.96,0.0
+Davis,ROCK2,ROCK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,93.61,95.32,57.5,98.45,85.17,98.48,0.0
+Davis,ROS1,ROS1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,278,True,83.11,87.58,36.67,97.06,37.77,85.25,3.96
+Davis,RPS6KA4(KinDom.1-N-terminal),RPS6KA4(Kin.Dom.1-N-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,269,True,77.92,86.84,24.32,98.21,38.29,75.46,14.5
+Davis,RPS6KA4(KinDom.2-C-terminal),RPS6KA4(Kin.Dom.2-C-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,79.35,87.91,28.1,97.18,40.15,77.65,12.88
+Davis,RPS6KA5(KinDom.1-N-terminal),RPS6KA5(Kin.Dom.1-N-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,270,True,78.29,86.94,23.36,97.77,40.37,75.19,14.44
+Davis,RPS6KA5(KinDom.2-C-terminal),RPS6KA5(Kin.Dom.2-C-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,81.31,87.77,35.72,96.7,40.84,79.77,6.87
+Davis,RSK1(KinDom.1-N-terminal),RSK1(Kin.Dom.1-N-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,86.31,89.97,49.81,98.23,49.62,88.08,0.38
+Davis,RSK1(KinDom.2-C-terminal),RSK1(Kin.Dom.2-C-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,83.86,89.23,29.03,98.13,47.29,89.15,8.53
+Davis,RSK2(KinDom.1-N-terminal),RSK2(Kin.Dom.1-N-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,88.01,90.73,54.5,98.31,55.38,93.08,0.0
+Davis,RSK3(KinDom.1-N-terminal),RSK3(Kin.Dom.1-N-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,87.23,90.61,54.25,98.45,53.46,88.46,0.0
+Davis,RSK3(KinDom.2-C-terminal),RSK3(Kin.Dom.2-C-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,83.71,89.04,27.56,98.05,46.12,89.15,8.53
+Davis,RSK4(KinDom.1-N-terminal),RSK4(Kin.Dom.1-N-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,86.1,89.23,50.19,98.3,45.35,90.7,0.0
+Davis,RSK4(KinDom.2-C-terminal),RSK4(Kin.Dom.2-C-terminal).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,82.29,87.32,30.31,98.24,37.21,87.21,8.91
+Davis,S6K1,S6K1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,92.35,94.92,54.11,98.76,74.43,98.09,0.0
+Davis,SBK1,SBK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,93.89,95.5,62.73,98.62,89.85,97.37,0.0
+Davis,SgK110,SgK110.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,95.78,96.62,79.19,98.77,95.51,100.0,0.0
+Davis,SGK3,SGK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,93.22,95.16,62.68,98.88,76.36,98.45,0.0
+Davis,SIK,SIK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,94.08,95.02,80.17,98.32,85.71,100.0,0.0
+Davis,SIK2,SIK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,252,True,93.59,95.0,76.53,98.32,83.73,100.0,0.0
+Davis,SLK,SLK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,85.43,90.81,32.58,97.94,55.6,87.64,6.18
+Davis,SNARK,SNARK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,93.96,95.13,77.61,98.5,85.26,100.0,0.0
+Davis,SNRK,SNRK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,85.78,91.25,28.15,98.41,57.48,90.55,6.3
+Davis,SRC,SRC.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,92.57,95.41,55.03,98.88,79.92,95.67,0.0
+Davis,SRMS,SRMS.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,89.37,95.23,30.49,98.86,74.9,88.8,3.47
+Davis,SRPK1,SRPK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,574,True,72.85,93.64,21.92,98.92,54.18,61.5,32.75
+Davis,SRPK2,SRPK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,604,True,73.27,92.39,25.29,98.92,52.32,61.92,32.78
+Davis,SRPK3,SRPK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,487,True,82.93,95.44,24.4,98.91,65.09,79.06,15.81
+Davis,STK16,STK16.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,274,True,96.1,97.3,77.85,98.88,94.16,100.0,0.0
+Davis,STK33,STK33.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,266,True,89.25,94.03,34.7,98.35,72.93,92.11,3.76
+Davis,STK35,STK35.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,85.96,91.87,34.48,98.37,57.75,89.06,4.86
+Davis,STK36,STK36.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,90.48,91.66,67.31,97.79,64.54,99.6,0.0
+Davis,STK39,STK39.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,275,True,85.5,91.74,29.58,98.74,60.0,85.45,6.18
+Davis,SYK,SYK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,90.83,95.43,31.74,98.9,76.25,92.72,3.83
+Davis,TAK1,TAK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,256,True,90.07,95.11,38.01,98.87,69.92,92.58,3.91
+Davis,TAOK1,TAOK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,92.58,94.97,51.13,98.73,76.77,96.85,0.0
+Davis,TAOK2,TAOK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,93.76,95.37,61.97,98.66,83.86,98.82,0.0
+Davis,TAOK3,TAOK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,91.83,94.48,49.85,98.71,74.41,96.85,0.39
+Davis,TBK1,TBK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,302,True,91.41,95.15,58.82,98.83,70.53,96.03,0.0
+Davis,TEC,TEC.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,90.1,93.99,48.52,98.83,69.69,93.7,0.39
+Davis,TESK1,TESK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,258,True,92.46,94.85,66.93,98.87,76.36,99.61,0.0
+Davis,TGFBR1,TGFBR1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,291,True,95.27,96.99,67.82,98.91,89.69,99.31,0.0
+Davis,TGFBR2,TGFBR2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,301,True,94.37,96.54,61.97,98.89,84.72,98.34,0.0
+Davis,TIE1,TIE1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,280,True,87.95,91.2,46.54,98.36,57.5,92.86,1.07
+Davis,TIE2,TIE2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,273,True,87.11,91.11,46.77,98.52,56.41,89.38,1.1
+Davis,TLK1,TLK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,279,True,93.1,95.35,73.25,98.79,75.99,100.0,0.0
+Davis,TLK2,TLK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,280,True,92.95,95.41,76.55,98.82,73.57,100.0,0.0
+Davis,TNIK,TNIK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,265,True,85.38,91.54,32.02,98.32,58.11,86.79,7.17
+Davis,TNK1,TNK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,88.11,93.97,42.19,98.71,66.41,87.02,1.91
+Davis,TNK2,TNK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,260,True,90.15,95.04,54.28,98.78,72.31,91.54,0.0
+Davis,TNNI3K,TNNI3K.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,85.94,90.03,41.7,98.61,50.19,88.89,3.07
+Davis,TRKA,TRKA.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,272,True,86.95,91.38,44.13,98.66,55.51,88.24,1.1
+Davis,TRKB,TRKB.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,270,True,87.07,91.69,45.96,98.43,60.37,88.89,0.74
+Davis,TRKC,TRKC.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,302,True,81.8,88.81,34.71,98.37,46.69,79.47,8.94
+Davis,TRPM6,TRPM6.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,231,True,82.68,86.17,42.51,93.5,17.32,87.01,1.3
+Davis,TSSK1B,TSSK1B.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,95.66,97.0,77.75,98.81,90.04,100.0,0.0
+Davis,TTK,TTK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,267,True,88.42,95.17,26.72,98.71,76.03,88.39,8.61
+Davis,TXK,TXK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,91.03,93.95,67.33,98.81,66.93,98.83,0.0
+Davis,TYK2(JH1domain-catalytic),TYK2(JH1domain-catalytic).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,280,True,89.07,91.87,55.65,98.57,60.36,94.29,0.0
+Davis,TYK2(JH2domain-pseudokinase),TYK2(JH2domain-pseudokinase).pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,287,True,83.61,90.38,26.53,97.61,52.61,87.11,9.76
+Davis,TYRO3,TYRO3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,273,True,84.06,88.63,31.37,98.62,42.49,86.81,5.13
+Davis,ULK1,ULK1.pdb,normalized_exact,AlphaFold2,"AlphaFold2/ColabFold predicted variant (headerless, uniform per-residue pLDDT)",,,,263,True,89.92,94.09,54.79,98.65,70.72,90.49,0.0
+Davis,ULK2,ULK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,90.27,94.46,46.92,98.46,72.24,92.02,0.76
+Davis,ULK3,ULK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,257,True,94.77,96.51,74.82,98.81,86.77,100.0,0.0
+Davis,VEGFR2,VEGFR2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,329,True,74.18,85.14,25.45,97.8,33.43,72.04,21.58
+Davis,VRK2,VRK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,291,True,95.73,97.24,70.46,98.91,91.07,100.0,0.0
+Davis,WEE1,WEE1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,271,True,90.34,95.37,36.36,98.77,75.65,91.88,4.8
+Davis,WEE2,WEE2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,275,True,88.69,94.72,33.96,98.57,75.64,88.73,5.45
+Davis,YANK1,YANK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,259,True,94.43,95.96,59.02,98.77,89.19,98.46,0.0
+Davis,YANK2,YANK2.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,95.44,96.55,77.3,98.83,93.1,100.0,0.0
+Davis,YANK3,YANK3.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,261,True,94.79,95.63,69.89,98.74,91.95,99.62,0.0
+Davis,YES,YES.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,254,True,92.78,95.35,56.51,98.83,81.89,96.06,0.0
+Davis,YSK1,YSK1.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,251,True,90.5,95.5,39.91,98.91,75.7,92.43,5.98
+Davis,YSK4,YSK4.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,264,True,89.36,94.22,32.76,98.61,73.48,92.42,4.55
+Davis,ZAK,ZAK.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,262,True,89.52,94.99,28.65,98.76,72.9,89.69,3.44
+Davis,ZAP70,ZAP70.pdb,normalized_exact,AlphaFold2,AlphaFold v2.0 (kinase-domain filtered),,,,263,True,88.81,94.47,32.07,98.87,70.72,88.97,4.56
